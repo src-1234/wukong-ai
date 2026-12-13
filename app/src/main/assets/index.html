@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>悟空</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======================= 首页 ======================= -->
+<section id="view-home" class="view active">
+  <header class="home-header">
+    <div class="hdr-actions">
+      <button class="icon-btn" id="btn-new-top" aria-label="新建对话">
+        <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.2 11.6c0 3.9-3.7 7.1-8.2 7.1-1 0-2-.15-2.9-.43L4.5 19.8l1.3-3.2C4.4 15.3 3.5 13.6 3.5 11.6c0-3.9 3.7-7.1 8.2-7.1s8.5 3.2 8.5 7.1z"/>
+          <path d="M11.8 8.5v6M8.8 11.5h6"/>
+        </svg>
+      </button>
+      <button class="icon-btn" id="btn-history" aria-label="对话历史">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <path d="M3.5 7h17M3.5 12h17M3.5 17h11"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <h1 class="brand">悟空，AI工作平台</h1>
+
+  <div class="composer-wrap home-composer">
+    <div class="composer" id="composer-home">
+      <div class="attach-bar" id="attach-home" hidden>
+        <div class="attach-chip">
+          <img class="attach-thumb" alt="待解读的图片">
+          <button class="attach-del" aria-label="移除图片">×</button>
+        </div>
+      </div>
+      <textarea id="input-home" rows="1" placeholder="需要悟空帮你干什么…" spellcheck="false"></textarea>
+      <div class="composer-bar">
+        <div class="bar-left">
+          <button class="round-btn" id="btn-plus-home" aria-label="上传图片让 AI 解读">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <button class="round-btn" id="btn-bolt-home" aria-label="切换模型">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13.2 3 6 13.2h4.8L9.8 21l7.2-10.4h-4.9z"/></svg>
+          </button>
+        </div>
+        <div class="bar-right">
+          <button class="pill" id="btn-mode-home">
+            <span class="mode-text">标准</span>
+            <svg class="chev" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5 12 15.5 18 9.5"/></svg>
+          </button>
+          <button class="send-btn" id="btn-send-home" aria-label="发送">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M3.4 11.2 19.6 4.1c.9-.4 1.8.5 1.4 1.4L13 21.7c-.4.9-1.7.8-2-.2l-1.7-5.9a1 1 0 0 0-.7-.7L4 12.9c-1-.3-1.1-1.5-.6-1.7z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="cases">
+    <div class="cases-head">
+      <span class="cases-title">精选案例</span>
+      <span class="cases-more">查看更多 <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px"><path d="M9 5l7 7-7 7"/></svg></span>
+    </div>
+
+    <div class="case-card">
+      <svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="gDesign" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#EAF8F0"/><stop offset="1" stop-color="#D9F0E4"/>
+          </linearGradient>
+          <linearGradient id="gDesk" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F7DDBE"/><stop offset="1" stop-color="#EAC79E"/>
+          </linearGradient>
+        </defs>
+        <rect width="340" height="150" fill="url(#gDesign)"/>
+        <circle cx="46" cy="128" r="26" fill="#CDEBDD" opacity=".55"/>
+        <circle cx="300" cy="30" r="34" fill="#CFEEDF" opacity=".45"/>
+        <g>
+          <rect x="118" y="14" width="26" height="26" rx="8" fill="#fff" opacity=".95"/>
+          <g fill="#F5A3B7"><rect x="124" y="20" width="5" height="5" rx="1.4"/><rect x="131" y="20" width="5" height="5" rx="1.4"/><rect x="124" y="27" width="5" height="5" rx="1.4"/><rect x="131" y="27" width="5" height="5" rx="1.4"/></g>
+          <rect x="152" y="12" width="26" height="26" rx="8" fill="#fff" opacity=".95"/>
+          <path d="M165 18.5a5.6 5.6 0 0 1 3 10.2v2.1h-6v-2.1a5.6 5.6 0 0 1 3-10.2z" fill="#F7C65C"/>
+          <rect x="186" y="16" width="26" height="26" rx="8" fill="#fff" opacity=".95"/>
+          <path d="M192 35.5c4-3.4 1.4-8.4 5.4-11.4l4.6-2.2-1.8 5.4c-1.4 4.4-4.6 6.2-8.2 8.2z" fill="#8CC7F0"/>
+        </g>
+        <rect x="66" y="112" width="206" height="9" rx="4.5" fill="url(#gDesk)"/>
+        <rect x="84" y="121" width="7" height="17" rx="3.5" fill="#E2BE97"/>
+        <rect x="248" y="121" width="7" height="17" rx="3.5" fill="#E2BE97"/>
+        <g transform="translate(236,86)">
+          <path d="M8 22c-6-3-7-12-1-16 3 3 4 10 1 16z" fill="#7CC79B"/>
+          <path d="M10 22c6-2 8-11 3-16-3 4-5 10-3 16z" fill="#9BD8B3"/>
+          <rect x="3" y="21" width="12" height="9" rx="3" fill="#E9C9A6"/>
+        </g>
+        <g transform="translate(96,40)">
+          <rect x="6" y="26" width="52" height="46" rx="17" fill="#BFE6D2"/>
+          <path d="M6 56c-5 0-8 3-8 7v9h10z" fill="#B2E0C8"/>
+          <path d="M58 56c5 0 8 3 8 7v9H56z" fill="#B2E0C8"/>
+          <circle cx="30" cy="14" r="13" fill="#F4CBA8"/>
+          <path d="M17 12c0-8 5-11 13-11s13 3 13 11c-2-4-6-6-13-6s-11 2-13 6z" fill="#4A3327"/>
+          <path d="M29 63c-6 0-10 4-10 9h42c0-5-4-9-10-9z" fill="#EAF6EF"/>
+          <circle cx="25" cy="16" r="1.4" fill="#3A2A20"/><circle cx="35" cy="16" r="1.4" fill="#3A2A20"/>
+          <path d="M27 21c2 1.6 4 1.6 6 0" stroke="#C98F6A" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(150,84) rotate(-8)">
+          <rect x="0" y="0" width="74" height="30" rx="5" fill="#2F3A45"/>
+          <rect x="3" y="3" width="68" height="24" rx="3.5" fill="#EDF7F1"/>
+          <path d="M8 24c6-8 12 2 18-6s10 4 16-4" stroke="#7FCB9F" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="52" cy="10" r="4" fill="#F7C65C"/>
+        </g>
+        <g transform="translate(70,92)">
+          <rect x="0" y="10" width="16" height="14" rx="4" fill="#F6E0C8"/>
+          <path d="M4 10 4 2M8 10 10 1M12 10 15 3" stroke="#F5A3B7" stroke-width="2.4" stroke-linecap="round"/>
+        </g>
+        <ellipse cx="196" cy="120" rx="13" ry="6" fill="#FFF" opacity=".85"/>
+        <circle cx="191" cy="118" r="2" fill="#F5A3B7"/><circle cx="197" cy="116" r="2" fill="#8CC7F0"/><circle cx="202" cy="119" r="2" fill="#F7C65C"/>
+      </svg>
+    </div>
+    <div class="case-label">设计</div>
+
+    <div class="case-card">
+      <svg viewBox="0 0 340 150" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="gFin" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#EDF4FE"/><stop offset="1" stop-color="#DDE9FB"/>
+          </linearGradient>
+        </defs>
+        <rect width="340" height="150" fill="url(#gFin)"/>
+        <circle cx="298" cy="122" r="30" fill="#D3E3FA" opacity=".55"/>
+        <g>
+          <rect x="126" y="12" width="26" height="26" rx="8" fill="#fff" opacity=".95"/>
+          <g fill="#6FA8E8"><rect x="132" y="18" width="14" height="12" rx="2" fill="none" stroke="#6FA8E8" stroke-width="1.6"/><circle cx="136" cy="22" r="1.2"/><circle cx="142" cy="22" r="1.2"/><circle cx="136" cy="26" r="1.2"/><circle cx="142" cy="26" r="1.2"/></g>
+          <rect x="158" y="10" width="26" height="26" rx="8" fill="#fff" opacity=".95"/>
+          <g fill="#F2B45C"><rect x="164" y="26" width="4" height="5" rx="1"/><rect x="170" y="23" width="4" height="8" rx="1"/><rect x="176" y="19" width="4" height="12" rx="1"/></g>
+          <rect x="190" y="14" width="26" height="26" rx="8" fill="#fff" opacity=".95"/>
+          <rect x="196" y="20" width="14" height="14" rx="2" fill="none" stroke="#9BB8E0" stroke-width="1.6"/>
+          <path d="M199 27h8M199 31h5" stroke="#9BB8E0" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+        <rect x="58" y="118" width="224" height="9" rx="4.5" fill="#E8DCCB"/>
+        <rect x="76" y="127" width="7" height="14" rx="3.5" fill="#DCCDB8"/>
+        <rect x="256" y="127" width="7" height="14" rx="3.5" fill="#DCCDB8"/>
+        <g transform="translate(62,98)">
+          <ellipse cx="12" cy="18" rx="13" ry="5" fill="#F0C979"/>
+          <ellipse cx="12" cy="14" rx="13" ry="5" fill="#F7D98F"/>
+          <ellipse cx="12" cy="10" rx="13" ry="5" fill="#FBE7AE"/>
+        </g>
+        <g transform="translate(64,86)">
+          <ellipse cx="10" cy="16" rx="10" ry="4" fill="#F0C979"/>
+          <ellipse cx="10" cy="12" rx="10" ry="4" fill="#F8DC95"/>
+        </g>
+        <g transform="translate(120,32)">
+          <rect x="4" y="24" width="54" height="62" rx="18" fill="#BBD4F5"/>
+          <path d="M4 58c-5 0-8 3-8 7v9h10z" fill="#A9C6EE"/>
+          <path d="M58 58c5 0 8 3 8 7v9H56z" fill="#A9C6EE"/>
+          <circle cx="30" cy="18" r="14" fill="#F4CBA8"/>
+          <path d="M16 16c0-9 6-13 14-13s14 4 14 13c-3-5-7-7-14-7s-11 2-14 7z" fill="#4A3327"/>
+          <circle cx="25" cy="20" r="1.4" fill="#3A2A20"/><circle cx="35" cy="20" r="1.4" fill="#3A2A20"/>
+          <path d="M27 25c2 1.6 4 1.6 6 0" stroke="#C98F6A" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(176,60)">
+          <rect x="0" y="0" width="82" height="52" rx="6" fill="#2F3A45"/>
+          <rect x="4" y="4" width="74" height="40" rx="3" fill="#F8FAFD"/>
+          <rect x="10" y="20" width="6" height="18" rx="2" fill="#8FCBF0"/>
+          <rect x="20" y="14" width="6" height="24" rx="2" fill="#7FCB9F"/>
+          <rect x="30" y="24" width="6" height="14" rx="2" fill="#F7C65C"/>
+          <rect x="40" y="10" width="6" height="28" rx="2" fill="#8AA9E8"/>
+          <path d="M52 34l8-8 5 4 7-12" stroke="#F5A3B7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="34" y="52" width="14" height="8" fill="#3B4753"/>
+          <rect x="22" y="60" width="38" height="4" rx="2" fill="#3B4753"/>
+        </g>
+        <g transform="translate(240,86) rotate(8)">
+          <rect x="0" y="0" width="30" height="38" rx="4" fill="#F4F7FB" stroke="#DEE7F2"/>
+          <rect x="4" y="4" width="22" height="9" rx="2" fill="#DCEBF9"/>
+          <g fill="#B9D3EF"><circle cx="9" cy="19" r="2.2"/><circle cx="16" cy="19" r="2.2"/><circle cx="23" cy="19" r="2.2"/><circle cx="9" cy="26" r="2.2"/><circle cx="16" cy="26" r="2.2"/><circle cx="23" cy="26" r="2.2"/><circle cx="9" cy="33" r="2.2"/><circle cx="16" cy="33" r="2.2"/></g>
+        </g>
+        <g transform="translate(146,104)">
+          <rect x="0" y="0" width="20" height="14" rx="2" fill="#fff" stroke="#E3EAF4"/>
+          <path d="M4 4h12M4 8h8" stroke="#C7D8EC" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+    <div class="case-label">财务</div>
+  </section>
+
+  <div class="brand-footer">
+    <img class="foot-logo" src="logo.png" alt="悟空">
+    <div class="foot-name">悟空</div>
+  </div>
+</section>
+
+<!-- ======================= 对话页 ======================= -->
+<section id="view-chat" class="view">
+  <header class="chat-header">
+    <button class="icon-btn" id="btn-back" aria-label="返回">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5 7.5 12l7 7"/></svg>
+    </button>
+    <div class="chat-title" id="chat-title">新对话</div>
+    <button class="icon-btn" id="btn-chat-new" aria-label="新建对话">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 11.6c0 3.9-3.7 7.1-8.2 7.1-1 0-2-.15-2.9-.43L4.5 19.8l1.3-3.2C4.4 15.3 3.5 13.6 3.5 11.6c0-3.9 3.7-7.1 8.2-7.1s8.5 3.2 8.5 7.1z"/><path d="M11.8 8.5v6M8.8 11.5h6"/></svg>
+    </button>
+  </header>
+
+  <div class="messages" id="messages"></div>
+
+  <div class="composer-wrap chat-composer">
+    <div class="composer" id="composer-chat">
+      <div class="attach-bar" id="attach-chat" hidden>
+        <div class="attach-chip">
+          <img class="attach-thumb" alt="待解读的图片">
+          <button class="attach-del" aria-label="移除图片">×</button>
+        </div>
+      </div>
+      <textarea id="input-chat" rows="1" placeholder="继续问悟空…" spellcheck="false"></textarea>
+      <div class="composer-bar">
+        <div class="bar-left">
+          <button class="round-btn" id="btn-plus-chat" aria-label="上传图片让 AI 解读">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <button class="round-btn" id="btn-bolt-chat" aria-label="切换模型">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13.2 3 6 13.2h4.8L9.8 21l7.2-10.4h-4.9z"/></svg>
+          </button>
+        </div>
+        <div class="bar-right">
+          <button class="pill" id="btn-mode-chat">
+            <span class="mode-text">标准</span>
+            <svg class="chev" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5 12 15.5 18 9.5"/></svg>
+          </button>
+          <button class="send-btn" id="btn-send-chat" aria-label="发送">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor"><path d="M3.4 11.2 19.6 4.1c.9-.4 1.8.5 1.4 1.4L13 21.7c-.4.9-1.7.8-2-.2l-1.7-5.9a1 1 0 0 0-.7-.7L4 12.9c-1-.3-1.1-1.5-.6-1.7z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 对话历史抽屉 ======================= -->
+<div class="drawer-mask" id="drawer-mask"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <span class="drawer-title">对话历史</span>
+    <button class="icon-btn small" id="btn-close-drawer" aria-label="关闭">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-user" id="drawer-user">
+    <div class="du-avatar">悟</div>
+    <div class="du-info">
+      <div class="du-name">未登录</div>
+      <div class="du-sub">点击登录，同步你的对话</div>
+    </div>
+    <button class="du-btn" id="btn-login-entry">登录</button>
+  </div>
+  <div class="conv-list" id="conv-list"></div>
+</aside>
+
+<!-- ======================= 模型 / 模式 选择 ======================= -->
+<div class="sheet-mask" id="sheet-model">
+  <div class="sheet">
+    <div class="sheet-grip"></div>
+    <div class="sheet-title">切换模型</div>
+    <button class="opt" data-model="deepseek-chat">
+      <div class="opt-ico chat-ico">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.8c0 3.7-3.6 6.7-8 6.7-1 0-1.9-.13-2.8-.38L5 20l1.2-3c-1.3-1.2-2.2-2.9-2.2-4.9C4 8.1 7.6 5 12 5s8 3.1 8 6.8z"/></svg>
+      </div>
+      <div class="opt-main">
+        <div class="opt-name">DeepSeek V3 <span class="badge">标准</span></div>
+        <div class="opt-desc">响应更快，适合日常问答、写作与办公</div>
+      </div>
+      <span class="opt-check"></span>
+    </button>
+    <button class="opt" data-model="deepseek-reasoner">
+      <div class="opt-ico think-ico">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 19h5M10.5 21.5h3"/><path d="M12 3a6.5 6.5 0 0 0-4 11.6V17h8v-2.4A6.5 6.5 0 0 0 12 3z"/></svg>
+      </div>
+      <div class="opt-main">
+        <div class="opt-name">DeepSeek R1 <span class="badge dark">高级</span></div>
+        <div class="opt-desc">思考完整，推理更强，适合复杂分析</div>
+      </div>
+      <span class="opt-check"></span>
+    </button>
+    <div class="sheet-tip">模型与「标准 / 高级」开关自动同步</div>
+  </div>
+</div>
+
+<div class="sheet-mask" id="sheet-mode">
+  <div class="sheet">
+    <div class="sheet-grip"></div>
+    <div class="sheet-title">对话模式</div>
+    <button class="opt" data-mode="standard">
+      <div class="opt-ico chat-ico">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.8c0 3.7-3.6 6.7-8 6.7-1 0-1.9-.13-2.8-.38L5 20l1.2-3c-1.3-1.2-2.2-2.9-2.2-4.9C4 8.1 7.6 5 12 5s8 3.1 8 6.8z"/></svg>
+      </div>
+      <div class="opt-main">
+        <div class="opt-name">标准</div>
+        <div class="opt-desc">快速响应，适合绝大多数问题</div>
+      </div>
+      <span class="opt-check"></span>
+    </button>
+    <button class="opt" data-mode="pro">
+      <div class="opt-ico think-ico">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6.5 6.5 0 0 0-4 11.6V17h8v-2.4A6.5 6.5 0 0 0 12 3z"/><path d="M10 21h4"/></svg>
+      </div>
+      <div class="opt-main">
+        <div class="opt-name">高级 <span class="badge dark">R1</span></div>
+        <div class="opt-desc">思考完整，推理较强，回答更严谨</div>
+      </div>
+      <span class="opt-check"></span>
+    </button>
+  </div>
+</div>
+
+<!-- ======================= 登录 ======================= -->
+<div class="login-mask" id="login-mask">
+  <div class="login-card">
+    <button class="login-close" id="btn-login-close" aria-label="关闭">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="login-logo"><img src="logo.png" alt="悟空"></div>
+    <div class="login-title">登录悟空</div>
+    <div class="login-sub">登录后可保存并跨设备查看对话记录</div>
+
+    <div class="login-tabs">
+      <button class="ltab active" data-tab="email">邮箱登录</button>
+      <button class="ltab" data-tab="phone">手机号登录</button>
+      <button class="ltab" data-tab="ding">钉钉扫码</button>
+    </div>
+
+    <div class="ltab-panel active" data-panel="email">
+      <div class="field"><input id="li-email" type="email" inputmode="email" placeholder="邮箱地址" autocomplete="off"></div>
+      <div class="field"><input id="li-pass" type="password" placeholder="密码（至少 6 位）" autocomplete="off"></div>
+      <button class="primary-btn" id="btn-email-login">登录 / 注册</button>
+      <div class="login-hint">首次登录会自动创建本地账号</div>
+    </div>
+
+    <div class="ltab-panel" data-panel="phone">
+      <div class="field phone"><span class="cc">+86</span><input id="li-phone" type="tel" inputmode="numeric" maxlength="11" placeholder="手机号"></div>
+      <div class="field code">
+        <input id="li-code" type="tel" inputmode="numeric" maxlength="6" placeholder="6 位验证码">
+        <button class="code-btn" id="btn-get-code">获取验证码</button>
+      </div>
+      <button class="primary-btn" id="btn-phone-login">登录 / 注册</button>
+      <div class="login-hint">演示环境：验证码由本地生成，填任意 6 位数字即可</div>
+    </div>
+
+    <div class="ltab-panel" data-panel="ding">
+      <div class="qr-wrap">
+        <canvas id="qr-canvas" width="220" height="220"></canvas>
+        <div class="qr-loading" id="qr-loading"><span class="spin"></span>生成二维码中</div>
+      </div>
+      <div class="qr-status" id="qr-status">请使用钉钉 App 扫码登录</div>
+      <div class="qr-actions">
+        <button class="ghost-btn" id="btn-qr-refresh">刷新二维码</button>
+        <button class="ghost-btn" id="btn-qr-demo">模拟扫码</button>
+      </div>
+      <div class="login-hint">演示环境：二维码由本机生成，扫码通道为模拟登录</div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
